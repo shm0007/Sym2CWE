@@ -4,3 +4,4 @@ Research artifacts accompanying the paper, including datasets, evaluation benchm
 
 **Authors:** Shamim Ehsan, Aritran Piplai, Marvin Weng, Monika Akbar, M. Shahriar Hossain
 
+[Paper (PDF)](https://github.com/shm0007/Sym2CWE/blob/main/Sym2Cwe.pdf)
