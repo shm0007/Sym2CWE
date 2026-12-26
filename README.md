@@ -7,7 +7,12 @@ Research artifacts accompanying the paper, including datasets, evaluation benchm
 [Paper (PDF)](https://github.com/shm0007/Sym2CWE/blob/main/Sym2Cwe.pdf)
 
 ## Datasets and benchmarks
-TBA
+
+The [cleaned benchmark](datasets/README.md) contains 4,096 query-label rows across general cybersecurity, healthcare and energy. Its counts differ from the original paper after overlap removal and CSV repairs.
+
+- [Download the CSV](datasets/sym2cwe.csv)
+- [Dataset on Hugging Face](https://huggingface.co/datasets/ehsan0007/Sym2CWE)
+- [Fine-tuned E5 model on Hugging Face](https://huggingface.co/ehsan0007/Sym2CWE-E5)
 
 ## Acknowledgments
 Research reported in this publication was supported by the Advanced Research Projects Agency for Health (ARPA-H)
